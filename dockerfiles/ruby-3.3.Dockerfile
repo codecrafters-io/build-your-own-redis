@@ -6,7 +6,7 @@ RUN apk add --no-cache \
     build-base~=0.5 \
     libssl3~=3.5 \
     readline-dev~=8.3 \
-    zlib-dev~=1.3
+    zlib-dev~=1.4
 
 # Re-build if Gemfile or Gemfile.lock changes
 ENV CODECRAFTERS_DEPENDENCY_FILE_PATHS="Gemfile,Gemfile.lock"
