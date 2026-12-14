@@ -61,10 +61,10 @@ $ redis-cli GET foo
 
 The tester will expect to receive `$3\r\nbar\r\n` as a response. That's the string `bar` encoded as a bulk string.
 
-After waiting for the key to expire, it will send another `GET` command:
+About 100 milliseconds later, once the key has expired, it will send another `GET` command:
 
 ```bash
-$ sleep 0.2 && redis-cli GET foo
+$ sleep 0.1 && redis-cli GET foo
 ```
 
 The tester will expect the response to be a null bulk string (`$-1\r\n`).
@@ -72,4 +72,4 @@ The tester will expect the response to be a null bulk string (`$-1\r\n`).
 ### Notes
 
 - Just like command names, command arguments are also case-insensitive. So `PX`, `px`, and `pX` are all valid.
-- The keys, values, and expiry times used in the tests will be random, so you won't be able to hardcode a response to pass this stage.
+- The keys and values used in the tests will be random, so you won't be able to hardcode a response to pass this stage.
