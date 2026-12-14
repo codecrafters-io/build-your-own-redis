@@ -81,7 +81,7 @@ The tester will then issue random `UNSUBSCRIBE` commands to the subscribed clien
 ```bash
 # In client 1, which was subscribed to 'foo' and 'baz'
 > UNSUBSCRIBE foo
-# Expects ["unsubscribed", "foo", 1] as an RESP array
+# Expects ["unsubscribe", "foo", 1] as an RESP array
 ```
 
 Finally, the tester will again publish messages to random channels:.
