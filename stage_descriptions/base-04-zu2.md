@@ -31,14 +31,15 @@ The tester will execute your program like this:
 $ ./your_program.sh
 ```
 
-It'll then send two `PING` commands concurrently using two different connections:
+It'll then open three connections to your server and keep them all open. It sends `PING` commands on them one at a time, switching between connections:
 
 ```bash
-# These two will be sent concurrently so that we can test your server's ability to handle concurrent clients.
+# Each of these comes from a different connection, while the others stay open.
 $ redis-cli PING
 $ redis-cli PING
 ```
-The tester will expect to receive two separate `+PONG\r\n` responses.
+
+The tester will expect a `+PONG\r\n` response to each command, on the connection that sent it.
 
 ### Notes
 
