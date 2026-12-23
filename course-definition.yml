@@ -18,6 +18,7 @@ concept_slugs: ["network-protocols", "tcp-overview"]
 languages:
   - slug: "blood"
     release_status: "alpha"
+    alpha_tester_usernames: ["rohitpaulk"]
   - slug: "c"
   - slug: "clojure"
   - slug: "cpp"
