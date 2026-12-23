@@ -16,6 +16,8 @@ completion_percentage: 30
 concept_slugs: ["network-protocols", "tcp-overview"]
 
 languages:
+  - slug: "blood"
+    release_status: "alpha"
   - slug: "c"
   - slug: "clojure"
   - slug: "cpp"

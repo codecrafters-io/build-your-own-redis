@@ -1,0 +1,13 @@
+# Blood build cache
+.blood/
+
+# Compiled output
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# macOS
+.DS_Store

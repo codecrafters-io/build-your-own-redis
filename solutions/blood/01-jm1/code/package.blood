@@ -1,0 +1,5 @@
+Package {
+    name: "codecrafters-redis"
+    src: "src"
+    entry: "codecrafters_redis.main"
+}

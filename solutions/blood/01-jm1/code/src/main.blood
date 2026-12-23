@@ -1,0 +1,9 @@
+namespace codecrafters_redis
+
+pub fn main() needs { std.sys.Net, std.sys.Stdio } fails { std.sys.IoError } {
+    let listener = std.sys.Net.listen(std.sys.SocketAddr.localhost(6379), std.sys.ListenOptions {})?
+    defer std.sys.Net.close_quiet(move listener)
+
+    let connection = std.sys.Net.accept(listener)?
+    defer std.sys.Net.close_quiet(move connection)
+}
