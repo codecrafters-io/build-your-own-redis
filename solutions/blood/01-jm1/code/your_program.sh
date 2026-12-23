@@ -15,7 +15,7 @@ set -e # Exit early if any commands fail
 (
   cd "$(dirname "$0")" # Ensure compile steps are run within the repository directory
   mkdir -p /tmp/codecrafters-build-redis-blood
-  blood build --dev -o /tmp/codecrafters-build-redis-blood/main
+  blood build --release -o /tmp/codecrafters-build-redis-blood/main
 )
 
 # Copied from .codecrafters/run.sh

@@ -9,4 +9,4 @@
 set -e # Exit on failure
 
 mkdir -p /tmp/codecrafters-build-redis-blood
-blood build --dev -o /tmp/codecrafters-build-redis-blood/main
+blood build --release -o /tmp/codecrafters-build-redis-blood/main
